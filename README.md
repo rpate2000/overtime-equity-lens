@@ -2,7 +2,11 @@
 
 **Which shifts should an operations team review when a blended overtime award rate hides a larger within-shift disparity?** This static visual analysis pairs a reproducible Python model with matched eligibility denominators. It uses only synthetic data and illustrates analytical methods, not actual employment outcomes or a legal fairness determination.
 
-![Synthetic overtime award rates: shifts and two schedule groups, with exact rates and the standardized scenario gap](opportunity.svg)
+## Result preview
+
+![Synthetic award rates by shift and schedule group, including the shift-standardized gap.](./opportunity.svg)
+
+The observed overtime award gap is 2.86 percentage points. Comparing both groups at a common shift mix puts it at 9.90 points.
 
 ## Decision and evidence
 
