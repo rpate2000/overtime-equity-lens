@@ -4,6 +4,8 @@
 
 ## Result preview
 
+[Open the quick HTML preview](https://rydham-analytics-previews-0100.vercel.app/overtime-equity-lens/)
+
 ![Synthetic award rates by shift and schedule group, including the shift-standardized gap.](./opportunity.svg)
 
 The observed overtime award gap is 2.86 percentage points. Comparing both groups at a common shift mix puts it at 9.90 points.
