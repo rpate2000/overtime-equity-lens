@@ -4,7 +4,7 @@
 
 ## Result preview
 
-[Open the quick HTML preview](https://rydham-analytics-previews-0100.vercel.app/overtime-equity-lens/)
+[Open the standalone interactive demo](https://rydham-analytics-previews-0100.vercel.app/overtime-equity-lens/)
 
 ![Synthetic award rates by shift and schedule group, including the shift-standardized gap.](./opportunity.svg)
 
