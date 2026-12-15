@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="380" viewBox="0 0 760 380" role="img" aria-labelledby="t d">
+<title id="t">Overtime opportunity by shift and schedule</title>
+<desc id="d">Observed awarded hours per eligible hour with fixed and flexible schedules shown separately. Dot position and labels both indicate rates.</desc>
+<rect width="760" height="380" rx="12" fill="#eef1f4"/>
+<g font-family="system-ui,sans-serif" fill="#222945">
+<text x="32" y="36" font-size="23" font-weight="700">Where opportunity differs</text>
+<text x="32" y="63" font-size="14">Weeks 53–104 • observed award hours / eligible hours</text>
+<path d="M220.0 92V270" stroke="#bdc5d2"/>
+<text x="220.0" y="86" font-size="12" text-anchor="middle">0%</text>
+<path d="M316.0 92V270" stroke="#bdc5d2"/>
+<text x="316.0" y="86" font-size="12" text-anchor="middle">20%</text>
+<path d="M412.0 92V270" stroke="#bdc5d2"/>
+<text x="412.0" y="86" font-size="12" text-anchor="middle">40%</text>
+<path d="M508.0 92V270" stroke="#bdc5d2"/>
+<text x="508.0" y="86" font-size="12" text-anchor="middle">60%</text>
+<path d="M604.0 92V270" stroke="#bdc5d2"/>
+<text x="604.0" y="86" font-size="12" text-anchor="middle">80%</text>
+<text x="32" y="129" font-size="15">Day</text>
+<path d="M484.2823989251252 124H532.1585681436682" stroke="#747b9a" stroke-width="3"/>
+<circle cx="484.2823989251252" cy="124" r="7" fill="#3e4087"/>
+<path d="M525.1585681436682 117h14v14h-14Z" fill="#ae590c"/>
+<text x="484.2823989251252" y="149" font-size="12" text-anchor="end">55.1%</text>
+<text x="532.1585681436682" y="112" font-size="12">65.0%</text>
+<text x="32" y="187" font-size="15">Evening</text>
+<path d="M398.53760732873457 182H445.5983610826577" stroke="#747b9a" stroke-width="3"/>
+<circle cx="398.53760732873457" cy="182" r="7" fill="#3e4087"/>
+<path d="M438.5983610826577 175h14v14h-14Z" fill="#ae590c"/>
+<text x="398.53760732873457" y="207" font-size="12" text-anchor="end">37.2%</text>
+<text x="445.5983610826577" y="170" font-size="12">47.0%</text>
+<text x="32" y="245" font-size="15">Overnight</text>
+<path d="M331.1670662457373 240H378.80330116223377" stroke="#747b9a" stroke-width="3"/>
+<circle cx="331.1670662457373" cy="240" r="7" fill="#3e4087"/>
+<path d="M371.80330116223377 233h14v14h-14Z" fill="#ae590c"/>
+<text x="331.1670662457373" y="265" font-size="12" text-anchor="end">23.2%</text>
+<text x="378.80330116223377" y="228" font-size="12">33.1%</text>
+<text x="32" y="301" font-size="14">● Fixed schedule      ■ Flexible schedule</text>
+<text x="32" y="331" font-size="14">Standardized gap: +9.90 pp; 50% equalization: +4.95 pp</text>
+<text x="32" y="353" font-size="12">Synthetic data only • scenario conserves awarded hours within each shift</text></g></svg>
